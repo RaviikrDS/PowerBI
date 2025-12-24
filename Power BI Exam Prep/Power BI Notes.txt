@@ -1,0 +1,370 @@
+What is power BI?
+
+Power BI is a business intelligence and data visualization tool developed by Microsoft. It allows users to connect to a wide variety of data sources, 
+transform and shape the data, and create interactive visualizations and reports. Power BI can be used to analyze and share insights from a range of data types, 
+including structured, semi-structured, and unstructured data.
+
+Power BI consists of several components, 
+1. including Power BI Desktop, 
+2. Power BI Service, 
+3. Power BI Mobile,
+4. Power BI Report Server. 
+
+
+Power BI Desktop is a Windows application used to create reports and visualizations. 
+
+Power BI Service is a cloud-based service used to publish, share, and collaborate on reports and dashboards.
+
+Power BI Mobile is a mobile application that enables users to view and interact with reports on-the-go.
+
+Power BI Report Server is an on-premises solution that allows users to host and share reports within their organization's network.
+
+Power BI supports a wide range of data sources, including Excel spreadsheets, cloud-based sources such as Azure SQL Database and SharePoint,
+and on-premises sources such as SQL Server and Oracle databases. Power BI also integrates with other Microsoft products, such as Excel, SharePoint, and Dynamics 365.
+
+============================================================================================================================================================================================
+Interview question asked in Power BI
+------------------------------------
+
+
+1. What is Power BI, and how does it differ from other business intelligence tools?
+Ans : Power BI is a business intelligence and data visualization tool developed by Microsoft. 
+      It differs from other tools in its ability to connect to a wide variety of data sources, its ease of use, and its integration with other Microsoft products.
+
+2. Can you explain the difference between Power BI Desktop and Power BI Service?
+Ans : Power BI Desktop is a Windows application used to create reports and visualizations, 
+	while Power BI Service is a cloud-based service used to publish, share, and collaborate on reports and dashboards.
+	The main difference is that Power BI Desktop is used for creating content, while Power BI Service is used for sharing and collaborating on that content.
+
+
+3. How do you connect to data sources in Power BI, and what types of data sources are supported?
+Ans : To connect to data sources in Power BI, you can use the Get Data function, which allows you to connect to a wide range of data sources, 
+	including Excel spreadsheets, cloud-based sources such as Azure SQL Database and SharePoint, and on-premises sources such as SQL Server and Oracle databases.
+
+
+4. Can you walk me through the process of creating a report in Power BI?
+Ans : To create a report in Power BI, you first need to connect to a data source and import the data into Power BI. 
+	Then you can create visualizations and add them to a report page. You can also create calculated columns and measures to perform calculations and add interactivity to the report.
+
+5. How do you create and use measures in Power BI, and what are some common functions used for calculating measures?
+ANS : Measures are calculations performed on the fly based on the data in the report, while calculated columns are calculations that are performed during the data import process.
+	Common functions used for calculating measures include SUM, AVERAGE, MAX, MIN, and COUNT.
+
+
+6. Can you explain the difference between calculated columns and measures in Power BI?
+Ans : Calculated columns are calculated during the data import process and are stored in the data model, while measures are calculated on the fly based on the data in the report. 
+	Measures are generally preferred over calculated columns for performance reasons.
+
+
+
+7. How do you optimize the performance of a Power BI report?
+Ans : To optimize the performance of a Power BI report, you can use techniques such as minimizing the number of visualizations on a page, 
+	using filters to reduce the amount of data displayed, and using the Power BI Performance Analyzer to identify bottlenecks.
+
+
+8. Can you describe how to create a dashboard in Power BI, and what types of visualizations can be used?
+Ans : To create a dashboard in Power BI, you can use the Dashboard tab in Power BI Service. You can add visualizations to the dashboard, 
+	set up tiles to display the visualizations, and add filters to allow users to interact with the data. Common visualizations used in dashboards include charts, tables, and maps.
+
+
+9. How do you publish and share reports and dashboards in Power BI?
+Ans : To publish and share reports and dashboards in Power BI, you can use the Publish function to publish the content to Power BI Service. 
+	From there, you can share the content with others and set up permissions to control who can access the content.
+
+
+10. Have you worked with any custom visuals in Power BI, and if so, can you provide an example of how you used them in a report or dashboard?
+Ans : Custom visuals are visualizations created by third-party developers that can be added to a Power BI report or dashboard. 
+	An example of a custom visual is the Chiclet Slicer, which allows users to filter data using a set of clickable icons. To use a custom visual, 
+	you can import it into Power BI Desktop and add it to the report or dashboard.
+
+
+------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Data Source : JSON Files
+
+Power BI can connect to virtually any type of data source, including (but not limited to):
+• Flat files & Folders (csv, text, Excel, JSON etc.)
+• Databases (SQL, Access, Oracle, IBM, MySQL, etc.)
+• Power Platform (Dataflows, Power BI datasets, Dataverse, etc.)
+• Azure (SQL Database, Blob Storage, Cosmos DB, Data Lake Storage, etc.)
+• Online Services (SharePoint, GitHub, Dynamics 365, Google Analytics, Salesforce, etc.)
+• Others (Web feeds, R scripts, Spark, Hadoop, etc.
+
+To connect any data source in power BI Desktop application --> Click "Get Data" --> All --> Here you'll get all data source.
+
+
+To connect data source to Json Files.
+--> Click "Get Data" --> All -->Json --> select Json file and open it.
+
+Now JSON file will open in query Editor. And it automittically performed 3 steps:
+
+1. Convert the JSON list to a table
+2. Expand the attributes in the list to columns
+3. Change the data type for each column
+
+QUERY EDITOR :
+=============
+-->The Query Editor in Power BI is a data transformation and shaping tool that allows you to transform and clean data from various sources before it is loaded into Power BI. 
+It is a graphical user interface that provides a set of tools to modify and enhance data from the selected data source.
+
+-->The Query Editor provides a visual representation of the data, making it easy to perform various operations such as filtering, sorting, grouping, merging, splitting, 
+and aggregating data. It also provides a step-by-step approach to building queries, allowing you to preview the results of each step before applying it to the data.
+
+-->Overall, the Query Editor in Power BI is a powerful tool that helps you transform and shape data to meet your business needs, ensuring that the data is accurate, 
+consistent, and ready for analysis in Power BI.
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+DATA SOURCE: POWER BI DATA SOURCE FILES (PBIDS):
+================================================
+-->A Power BI Data Source (PBIDS) file is a text file that contains information about a data source connection in Power BI. 
+It includes the connection details and credentials required to connect to a specific data source, such as a SQL Server database, 
+Oracle database, Excel workbook, or a web API. The PBIDS file is saved with a .pbids file extension.
+
+-->PBIDS files can be shared among team members and used to connect to data sources in Power BI Desktop or Power BI Service. 
+They are particularly useful for creating a standard connection configuration that can be used by multiple reports or dashboards. 
+By using a PBIDS file, you can simplify the process of connecting to a data source by providing all the necessary details in a single file.
+
+To create a PBIDS file, you can follow these steps:
+---------------------------------------------------
+1. Open Power BI--> Click on File --> Option & Settings --> Data Source settings.
+2. Data Source settings-->Select file--> Export PBIDS--> Select location and save.
+3. 
+Note: You can now use the PBIDS file to quickly connect to the same data source from other reports or dashboards in Power BI.
+
+Key Benefits:
+✓ They make data sources easier to share with other users
+✓ They are useful for new report designers who are not familiar with available data sources
+✓ They speed up the “Get Data” process
+✓ They only support a single data source in one file
+✓ They can be autogenerated within Power BI Desktop (preferred method) or directly from a text editor
+============================================================================================================
+= NOTE: Power BI Data Source files do not store user authentication credentials like username and password =
+============================================================================================================
+
+DATA SOURCE: MICROSOFT DATAVERSE:
+=================================
+-->The Microsoft Dataverse (Common Data Service) is a cloud-based storage option for 
+   your organization’s data that you can connect to business applications.
+
+Key Benefits:
+✓ Easy to manage – Both the metadata and data are stored in the cloud 
+✓ Easy to secure – Users can only see data if they are granted access
+✓ Easy to access – Connect to Power BI, Power Apps, Power Automate, and Power Virtual Agents
+
+NOTE : To connect to Microsoft Dataverse, you’ll need to know the server address, which typically has the following 
+       format: https://company.crm.dynamics.com. 
+	  And maker permissions to access the portal and read permissions to access data within tables
+
+
+DATA SOURCE: SQL SERVER ANALYSIS SERVICES TABULAR (SSAS):
+=========================================================
+
+There are two methods to connect SSAS tabular models: 
+
+1. Import 
+2. Live Connection
+
+-->Click on Get Data-->Database--> SQL server analysis service database--> connect.
+
+Import : Slect database 
+
+Select model or perspective, and 
+then specific table or column
+✓ Import data into memory
+✓ Shape data with Query Editor
+✓ Create & enhance data model
+
+Live Connection :
+
+✓ Live connection to tabular model
+✓ Select model or perspective
+✓ Looking at most recent data
+
+
+NoTE: If you plan to publish your tabular 
+model to Power BI Service and it’s 
+built from a Live connection, you 
+must have a data gateway installed
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+DATA SOURCE: SHAREPOINT ONLINE:
+===============================
+--> SharePoint Online lets companies organize, share, and access information via sites
+    Sites contain document libraries, a special type of folder, that store folders and files
+
+1. Goto Query Editor--. New Source-->Get Data--> Search share point--> Share Point Folder-->connect	
+2. Give Site URL-->Ok
+3. Combine & Transform the data-->Expand combine--> Combine & Transform Data
+4. Filter folder path to correct document Library-->ok
+
+It will open new file in Query Editor. Perform operation.--> Load into the data Model and make report and dashboard.
+
+
+-->SharePoint is a web-based collaboration and document management platform developed by Microsoft. It provides a centralized location for storing, organizing, 
+and sharing information and documents within an organization.
+
+-->SharePoint allows teams to work together on documents, share knowledge and ideas, and collaborate on projects in real-time. 
+It provides a variety of features and tools, including:
+
+1.Document management: SharePoint allows you to create, store, and manage documents in a centralized location. It provides version control, check-in/check-out, 
+and document history features, making it easy to track changes and collaborate on documents.
+
+2.Team sites: SharePoint allows you to create team sites for different departments or projects within an organization. 
+These sites can include document libraries, discussion boards, calendars, task lists, and more.
+
+3.Workflow automation: SharePoint provides workflow capabilities that allow you to automate business processes and streamline document approval workflows.
+
+4.Search: SharePoint provides a powerful search feature that allows you to quickly find documents, information, and people within your organization.
+
+5.Security: SharePoint provides granular security controls that allow you to control who has access to documents and information within your organization.
+
+
+-->SharePoint integrates with other Microsoft products, including Office 365, Power BI, and Dynamics 365, allowing you to create a comprehensive collaboration 
+and data management solution for your organization.
+
+
+
+=====================================================================================================================================================================
+
+STORAGE MODES :
+==============
+In Power BI, storage mode refers to the way data is stored and accessed in the data model. 
+
+There are two storage modes in Power BI: 
+1. Import 
+2. DirectQuery.
+
+Import mode: In import mode, data is imported and stored in Power BI's internal memory, which is called the in-memory model. 
+This mode is suitable for small to medium-sized datasets and provides faster query performance as all the data is stored in memory. 
+In this mode, the data is loaded from the source into the in-memory model, and any changes made to the data in the source will not 
+be reflected in the Power BI report until the data is refreshed.
+
+DirectQuery mode: In DirectQuery mode, data is not imported into Power BI's in-memory model but is queried directly from the source. 
+This mode is suitable for large datasets or when you need to have real-time data access. In this mode, Power BI sends queries to the data source to 
+retrieve data and display it in the report. Any changes made to the data in the source will be immediately reflected in the Power BI report.
+
+Choosing the right storage mode for your data depends on the size and complexity of your data,  2the need for real-time data access, and the desired query performance.
+
+
+=======================================================================================================================================================================
+
+DATA SOURSE SETTINGS :
+=====================
+The Data Source Settings allow you to manage data connections and permissions
+
+Connections to local files reference the exact path
+If the file name or location changes, you will need to 
+change the source and browse to the current version
+
+PRO TIP: DYNAMIC SOURCES WITH PARAMETERS :
+==========================================
+
+Parameters are a useful way to change data source values dynamically in Power Query.
+
+
+In Power BI, parameters are user-defined values that can be used to create dynamic and flexible reports. 
+Parameters allow users to interact with a report by specifying values that are used in calculations, filters, and other data transformations. 
+Parameters can be used in both import and DirectQuery modes.
+
+Here are some common use cases for parameters in Power BI:
+
+Filter data: Parameters can be used to filter data based on user-selected values. For example, a parameter can be created to filter data by a specific 
+date range or a specific product category.
+
+Switch between different measures: Parameters can be used to switch between different measures or calculations. For example, a parameter can be created 
+to switch between showing revenue and profit in a report.
+
+Customize visuals: Parameters can be used to customize visualizations in a report. For example, a parameter can be created 
+to change the color of a chart or the font size of a table.
+
+To create a parameter in Power BI, follow these steps:
+
+Go to the "Modeling" tab in Power BI Desktop.
+Click on "New Parameter" in the "Calculations" group.
+Specify the parameter name, data type, and default value.
+Use the parameter in calculations, filters, and other data transformations.
+Once the parameter is created, it can be added to a report as a slicer or a dropdown list, allowing users to interact with the report by selecting 
+different values for the parameter.
+
+
+===================================================================================================================================================================
+DATA PROFILING :
+================
+
+Data profiling is the process of examining and analyzing the data in a dataset to gain insights into its quality, accuracy, completeness, and consistency. 
+In Power BI, data profiling is a feature that allows users to automatically analyze and visualize the data in a dataset to identify potential issues and 
+opportunities for improvement.
+
+COMMON QUESTIONS:
+• What data profiling tool shows row values as either valid, 
+error, or empty?
+• As part of data QA, you need to determine if the ‘state’ column 
+values are defined consistently, what should you do?
+• From the query editor, you turn on column profile and column 
+distribution, which of the following are true?
+
+View Menu : The VIEW tab includes data preview and other advanced editing tools
+
+-> Data profiling tools like column quality, column distribution, and column profile provide a 
+visual way to explore data and get a sense of your dataset composition
+
+-->Column quality : It shows the percentage of values within a column that are valid, have errors, or are empty
+
+Pro Tip : Use the contextual menu to solve column quality issues instead of having to 
+right-click or find the right Power Query option
+
+
+-->Column distribution : It provides a sample distribution of the data within the column
+
+Pro Tip : Use column distribution to identify primary keys within your lookup tables(To check unique values)
+
+-->Column profile :It provides a more holistic view of data within a column providing sample distribution of the data and column statistics
+
+Column statistics provide a bit 
+more detail than distribution view
+
+====================================================================================================================================================================
+
+CLEAN, TRANSFORM & LOAD DATA : Refer PDF
+==============================
+
+
+
+
+
+
+=============================================================================================================================
+= DATA MODELING =
+=================
+
+Data modeling in Power BI involves defining relationships between tables, creating calculated columns and measures, and shaping the data to fit the needs of your analysis. Here are the basic steps to follow when modeling data in Power BI:
+
+
+1. Connect to your data source: Start by connecting to your data source, which could be a database, an Excel file, or another type of data file. 
+	You can also import data from multiple sources and combine them into a single dataset.
+
+2. Import data: Once you have connected to your data source, import the relevant data into Power BI. This will create tables that you can use for modeling.
+
+3. Define relationships: Define relationships between the tables in your dataset. To do this, select the “Manage Relationships” option from the “Modeling” tab 
+	in the ribbon, and then create the necessary relationships between the tables.
+
+4. Create calculated columns: Create calculated columns to add new data to your dataset. Calculated columns are derived from existing data, 
+	and can be used to perform calculations or create new data based on existing data.
+
+5. Create measures: Create measures to perform calculations on your data. Measures are similar to calculated columns, but they are used for aggregating data, 
+	such as calculating sums or averages.
+
+6. Shape data: Use Power Query to shape the data in your dataset. This includes filtering, grouping, pivoting, and transforming data to fit the needs of your analysis.
+
+7. Optimize performance: Optimize the performance of your dataset by removing unnecessary columns, reducing the size of the dataset, and optimizing calculations.
+
+
+By following these steps, you can create a data model in Power BI that is optimized for your analysis and reporting needs.
+
+
+
+
+
+
+
+
